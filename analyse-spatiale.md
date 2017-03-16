@@ -1,5 +1,6 @@
 
 # Besoins - phase 1
+Voici les besoins phase 1 et avec la chronologie d'utilisation dans igo2 : 
 1. Faire une recherche texte libre sur toutes les couches dans le contexte qui sont disponible pour l'analyse spatiale
 2. Sélectionner la couche pour l'analyse spatiale à venir (JSON, WFS, ou service web maison qui renvoit les géométries et attributs)
 3. Identifer une seule géométrie (point + diamètre, polygone, questionner un WFS pour identifier le polygone de départ) pour l'analyse
