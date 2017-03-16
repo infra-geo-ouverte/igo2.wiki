@@ -1,4 +1,21 @@
 
-Analyse spatiale / atelier du 4 novembre 2016
+# Besoins - phase 1
+1. Faire une recherche texte libre sur toutes les couches dans le contexte qui sont disponible pour l'analyse spatiale
+2. Sélectionner la couche pour l'analyse spatiale à venir (JSON, WFS, ou service web maison qui renvoit les géométries et attributs)
+3. Identifer une seule géométrie (point + diamètre, polygone, questionner un WFS pour identifier le polygone de départ) pour l'analyse
+4. Filtrer sur un champs attributaire (? pas sûr que ça doit être dans la phase 1)
+5. Lancer la requête d'analyse spatiale sur la couche à partir d'une seule géométrie (et filtre attributaire : à voir)
+6. Affichage de la liste des géométries et attributs dans la carte
+
+# Besoins - phase 2
+* Pouvoir faire des requêtes sur plus d'une géométrie (ex. une couche au complet)
+* Pouvoir faire des reprojections si la couche analysée n'est pas disponible dans la projection de la carte
+* Sécuriser les services de couche à analyser par une méthode d'authenfication par clé (token)
+
+
+
+# Historique
+
+## Analyse spatiale / atelier du 4 novembre 2016
 
 À ce moment, un API qui permettrait de construire des requêtes WFS est privilégié. Toutefois les problèmes de performances détectés par la FADQ vont devoir être analysés afin de s'assurer que l'utilisation de WFS est la bonne solution. L'API pourrait aussi permettre une configuration hybride, donc permettre des requetes WFS ou des requetes SQL par un service web maison.
