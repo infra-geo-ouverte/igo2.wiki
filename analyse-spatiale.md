@@ -3,16 +3,24 @@
 Voici les besoins phase 1 et avec la chronologie d'utilisation dans igo2 : 
 1. Faire une recherche texte libre sur toutes les couches dans le contexte qui sont disponible pour l'analyse spatiale
 2. Sélectionner la couche pour l'analyse spatiale à venir (JSON, WFS, ou service web maison qui renvoit les géométries et attributs)
-3. Identifer une seule géométrie (point + diamètre, polygone, questionner un WFS pour identifier le polygone de départ) pour l'analyse
+3. Identifer une seule géométrie (point + diamètre, une ligne avec diamètre, un polygone, questionner un WFS pour identifier un polygone de départ) pour l'analyse 
 4. Filtrer sur un champs attributaire (? pas sûr que ça doit être dans la phase 1)
-5. Lancer la requête d'analyse spatiale sur la couche à partir d'une seule géométrie (et filtre attributaire : à voir)
+5. Lancer la requête d'analyse spatiale sur la couche à partir d'une seule géométrie (et filtre attributaire : à voir) et d'une seule opération possible : est-ce qu'ils s'intersectent (ST_Intersects)
 6. Affichage de la liste des géométries et attributs dans la carte
+
+Estimation générale des travaux : X j/p
+
+Composante : corps d'IGO2, pas besoin de service API côté serveur.
 
 # Besoins - phase 2
 * Pouvoir faire des requêtes sur plus d'une géométrie (ex. une couche au complet)
 * Pouvoir faire des reprojections si la couche analysée n'est pas disponible dans la projection de la carte
+* Permettre d'autre requête que "ils s'intersectent", touche à, n'est pas inclus dans, Equals, à l'intérieur de, BBOX, etc. 
 * Sécuriser les services de couche à analyser par une méthode d'authenfication par clé (token)
 
+Estimation générale des travaux : X j/p
+
+Composantes : corps d'IGO2 et développement d'un serveur API qui va gérer les différentes géométries, projections, combiner les géométries, etc.
 
 
 # Historique
