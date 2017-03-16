@@ -13,7 +13,7 @@ Estimation générale des travaux : X j/p
 Composante : corps d'IGO2, pas besoin de service API côté serveur.
 
 # Besoins - phase 2
-* Pouvoir faire des requêtes sur plus d'une géométrie (ex. une couche au complet)
+* Pouvoir faire des requêtes sur plus d'une géométrie (ex. requête sur deux couches au complet)
 * Pouvoir faire des reprojections si la couche analysée n'est pas disponible dans la projection de la carte
 * Permettre d'autre requête que "ils s'intersectent", touche à, n'est pas inclus dans, Equals, à l'intérieur de, BBOX, etc. 
 * Sécuriser les services de couche à analyser par une méthode d'authenfication par clé (token)
