@@ -8,6 +8,8 @@ Voici les besoins phase 1 et avec la chronologie d'utilisation dans igo2 :
 5. Lancer la requête d'analyse spatiale sur la couche à partir d'une seule géométrie (et filtre attributaire : à voir) et d'une seule opération possible : est-ce qu'ils s'intersectent (ST_Intersects)
 6. Affichage de la liste des géométries et attributs dans la carte
 
+> Test de commentaire
+
 Développement inital : programmer le nouvel outil/menu Analyse spatiale (comme Angular2 tool) dans IGO2
 
 Estimation générale des travaux : X j/p
