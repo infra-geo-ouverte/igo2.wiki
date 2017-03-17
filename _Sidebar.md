@@ -1,1 +1,1 @@
-[Support Markdown](https://guides.github.com/features/mastering-markdown/)
+<a href="https://guides.github.com/features/mastering-markdown/" target="_blank">Support Markdown</a>
