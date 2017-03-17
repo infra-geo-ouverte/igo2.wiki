@@ -9,6 +9,7 @@ Voici les besoins phase 1 et avec la chronologie d'utilisation dans igo2 :
 6. Affichage de la liste des géométries et attributs dans la carte
 
 > Commentaire
+*ST Ce ne sont pas des besoins mais des fonctions. Je vais mettre bientôt ce que j'avais pour la requête spatiale, Besoins et objectifs. Faudra au moins s'entendre sur ces points*
 
 Développement inital : programmer le nouvel outil/menu Analyse spatiale (comme Angular2 tool) dans IGO2
 
