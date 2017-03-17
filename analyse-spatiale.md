@@ -1,6 +1,9 @@
 
 # Besoins - phase 1
-Voici les besoins phase 1 et avec la chronologie d'utilisation dans igo2 : 
+Voici le besoin phase 1 :
+* Faire une analyse spatiale simple (intersection) à partir d'une seule géométrie sur une seule couche. 
+
+Chronologie d'utilisation dans igo2 pour ce besoin : 
 1. Faire une recherche texte libre sur toutes les couches dans le contexte qui sont disponible pour l'analyse spatiale
 2. Sélectionner la couche pour l'analyse spatiale à venir (JSON, WFS, ou service web maison qui renvoit les géométries et attributs)
 3. Identifer une seule géométrie (point + diamètre, une ligne avec diamètre, un polygone, questionner un WFS pour identifier un polygone de départ) pour l'analyse 
