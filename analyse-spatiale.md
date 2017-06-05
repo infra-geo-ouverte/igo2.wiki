@@ -18,6 +18,10 @@ Développement inital : programmer le nouvel outil/menu Analyse spatiale (comme 
 
 Estimation générale des travaux : X j/p
 
+Nouvel outil web d'analyse spatiale : https://www.mapbox.com/blog/how-fast-is-turf/
+Browser-based geoprocessing is an alternative to using Web Processing Services (WPS), which require a complex server-side infrastructure and which take longer to return results even for trivial tasks and whose setup requires a considerable set of skills and necessary user permissions. Turf.js is a pure JavaScript library, meaning that anyone with a basic knowledge of JavaScript can get started quickly. Turf.js is very well documented, flexible, and user friendly. It offers a multitude of geoprocessing tools, covering all the classics that are used in every desktop GIS software (e.g. buffer, erase, intersect, merge) and many advanced features.
+
+
 Composante : corps d'IGO2, pas besoin de service API côté serveur.
 
 # Besoins - phase 2
@@ -31,7 +35,7 @@ Estimation générale des travaux : X j/p
 
 Composantes : corps d'IGO2 et développement d'un serveur API qui va gérer les différentes géométries, projections, combiner les géométries, etc.
 
-Nouvel outil web: https://www.mapbox.com/blog/how-fast-is-turf/
+
 
 
 # Historique
