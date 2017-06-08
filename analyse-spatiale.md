@@ -1,7 +1,7 @@
 # Planification été 2017 : 
 1.
 - Nouveau prototype : outil / menu IGO2Lib - Requête spatiale
-- Utiliser une couche de l'arobrescence exposée en WFS et WMS (RuneTime Substitution avec une variable par champ avex RegEx)
+- Utiliser une couche de l'arobrescence exposée en WFS et WMS (RuneTime Substitution avec une variable par champ avec RegEx)
 - Filtre géographique en WKT par RUN TIME Substitution : Steve (BD seulement), sinon ce sera avec un WFS-GetFeature pour shapefile.
 - Sélectionner le champs retourné par WFS-DescribeFeatureType
 - Écrire la valeur du filtre descriptif
