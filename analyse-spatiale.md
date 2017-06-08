@@ -1,3 +1,11 @@
+# Planification été 2017 : 
+1.
+- Nouveau outil / menu IGO2Lib - Requête spatiale
+- Utiliser une couche de l'arobrescence exposée en WFS et WMS (RuneTime Substitution : Steve : Une variable par champ? )
+- Sélectionner le champs retourné par WFS-DescribeFeatureType
+- Écrire la valeur du filtre descriptif
+- Afficher les résultats sur la carte (ou liste)
+- Exporter en GeoJSON ou CSV
 
 # Besoins - phase 1
 Voici le besoin phase 1 :
