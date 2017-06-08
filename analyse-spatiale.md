@@ -7,7 +7,7 @@
 - Écrire la valeur du filtre descriptif
 - Afficher les résultats sur la carte (ou liste)
 - Exporter en GeoJSON ou CSV
-** Penser à Proj4 pour reprojection **
+- ** Penser à Proj4 pour reprojection (EPSG:3857) **
 
 # Besoins - phase 1
 Voici le besoin phase 1 :
