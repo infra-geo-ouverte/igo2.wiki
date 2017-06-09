@@ -7,8 +7,8 @@
 -     ** Penser à Proj4 pour reprojection (EPSG:3857) **
 
 Chronologie d'utilisation dans igo2 pour ce besoin :
-1- Sélectionner la couche à analyser dans le mun / outil Analyse spatiale d'Igo2Lib
-2- Sélectionner le champs à filtrer par WFS-DescribeFeatureType
-3- Écrire la valeur du filtre descriptif et/OU la zone géographique (ST_WITHIN seulement)
-4- Afficher les résultats sur la carte (ou liste)
-5- Exporter en GeoJSON ou CSV
+- Sélectionner la couche à analyser dans le mun / outil Analyse spatiale d'Igo2Lib
+- Sélectionner le champs à filtrer par WFS-DescribeFeatureType
+- Écrire la valeur du filtre descriptif et/OU la zone géographique (ST_WITHIN seulement)
+- Afficher les résultats sur la carte (ou liste)
+- Exporter en GeoJSON ou CSV
