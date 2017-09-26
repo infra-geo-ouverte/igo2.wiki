@@ -13,5 +13,5 @@ Chronologie d'utilisation dans igo2 pour ce besoin :
 - Afficher les résultats sur la carte (ou liste :WFS)
 - Exporter en GeoJSON ou CSV (WFS)
 
-Première proposition de fitrage attributaire (2017-09-26):
+Première proposition de fitrage attributaire (2017-09-26) [URL](https://github.com/pelord/AttributeFilter/blob/master/OutilFiltrage_170831_v1.png):
 ![Schema filtre](https://github.com/pelord/AttributeFilter/blob/master/OutilFiltrage_170831_v1.png)
