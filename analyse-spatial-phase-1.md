@@ -12,3 +12,6 @@ Chronologie d'utilisation dans igo2 pour ce besoin :
 - Écrire _ou sélectionner_ la valeur du filtre descriptif et/OU la zone géographique par OGC Filter
 - Afficher les résultats sur la carte (ou liste :WFS)
 - Exporter en GeoJSON ou CSV (WFS)
+
+Première proposition de fitrage attributaire (2017-09-26):
+![Schema filtre](https://github.com/pelord/AttributeFilter/blob/master/OutilFiltrage_170831_v1.png)
