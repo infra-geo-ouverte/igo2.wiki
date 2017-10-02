@@ -481,8 +481,6 @@ La syntaxe est donc la suivante:
 
 # Exemples d'appels:
 
-http://localhost:8080/cgi-bin/mapserv?map=/sqlite/sqlite_1_m.map&&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&BBOX=-7938878.69123147707432508,5892149.47317822091281414,-7898432.98308156710118055,5948761.44506115652620792&CRS=EPSG:3857&WIDTH=673&HEIGHT=942&LAYERS=exemple_gabarit_parent_sans_comportement_par_geometrie&STYLES=&FORMAT=image/png&QUERY_LAYERS=exemple_gabarit_parent_sans_comportement_par_geometrie&INFO_FORMAT=application/json&I=290&J=464&FEATURE_COUNT=10
+https://ws.mapserver.transports.gouv.qc.ca/swtq?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&BBOX=-7993532.31452932488173246,5748564.07200030609965324,-7764019.79204700607806444,6069813.39767392352223396&CRS=EPSG:3857&WIDTH=673&HEIGHT=942&LAYERS=histo_stations_meteoroutieres&STYLES=&FORMAT=image/png&QUERY_LAYERS=histo_stations_meteoroutieres&INFO_FORMAT=text/html&I=331&J=435&FEATURE_COUNT=10
 
-http://localhost:8080/cgi-bin/mapserv?map=/sqlite/sqlite_1_m.map&&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&BBOX=-7938878.69123147707432508,5892149.47317822091281414,-7898432.98308156710118055,5948761.44506115652620792&CRS=EPSG:3857&WIDTH=673&HEIGHT=942&LAYERS=exemple_gabarit_parent_sans_comportement_par_geometrie&STYLES=&FORMAT=image/png&QUERY_LAYERS=exemple_gabarit_parent_sans_comportement_par_geometrie&INFO_FORMAT=text/html&I=290&J=464&FEATURE_COUNT=10
-
-
+https://ws.mapserver.transports.gouv.qc.ca/swtq?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&BBOX=-7993532.31452932488173246,5748564.07200030609965324,-7764019.79204700607806444,6069813.39767392352223396&CRS=EPSG:3857&WIDTH=673&HEIGHT=942&LAYERS=histo_stations_meteoroutieres&STYLES=&FORMAT=image/png&QUERY_LAYERS=histo_stations_meteoroutieres&INFO_FORMAT=application/json&I=331&J=435&FEATURE_COUNT=10
