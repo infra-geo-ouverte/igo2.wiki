@@ -185,7 +185,7 @@ La syntaxe est donc la suivante:
         	STATUS				OFF
         	CONNECTIONTYPE OGR
         	CONNECTION "spatialite.sqlite"
-        	DATA "bgr_v_segmn_route_compl_act_mtq"
+        	DATA "data"
         	PROJECTION
         	  "init=epsg:3857"
         	END
@@ -208,7 +208,7 @@ La syntaxe est donc la suivante:
         	STATUS				OFF
         	CONNECTIONTYPE OGR
         	CONNECTION "spatialite.sqlite"
-        	DATA "bgr_v_segmn_route_compl_act_mtq"
+        	DATA "data"
         	PROJECTION
         	  "init=epsg:3857"
         	END
@@ -231,7 +231,7 @@ La syntaxe est donc la suivante:
         	STATUS				ON
         	CONNECTIONTYPE OGR
         	CONNECTION "geopackage.gpkg"
-        	DATA "gbr_v_segm_route_compl_act_mtq"
+        	DATA "data"
         	PROJECTION
         	"init=epsg:3857"
         	END
@@ -255,7 +255,7 @@ La syntaxe est donc la suivante:
         	STATUS				ON
         	CONNECTIONTYPE OGR
         	CONNECTION "geopackage.gpkg"
-        	DATA "gbr_v_segm_route_compl_act_mtq"
+        	DATA "data"
         	PROJECTION
         	"init=epsg:3857"
         	END
@@ -279,7 +279,7 @@ La syntaxe est donc la suivante:
         	STATUS				ON
         	CONNECTIONTYPE OGR
         	CONNECTION "geopackage.gpkg"
-        	DATA "gbr_v_segm_route_compl_act_mtq"
+        	DATA "data"
         	PROJECTION
         	"init=epsg:3857"
         	END
@@ -349,16 +349,16 @@ La syntaxe est donc la suivante:
     <table id = 'TBL_initial' class="table table-striped" >
           <thead>
               <tr>
-                <th width='20%'>cod_stat_sous_route:</th>
-                <th width='10%'>num_rtss: </th>
-                <th width='10%'>num_route: </th>
-                <th width='20%'>num_tronc: </th>
-                <th width='20%'>num_sectn: </th>
+                <th width='20%'>field1:</th>
+                <th width='10%'>field2: </th>
+                <th width='10%'>field3: </th>
+                <th width='20%'>field4: </th>
+                <th width='20%'>field5: </th>
               </tr>
           </thead>
           <tbody>
     		
-    <tr><td>[cod_stat_sous_route]</td><td>[num_rtss]</td><td>[num_route]</td><td>[num_tronc]</td><td>[num_sectn]</td></tr>
+    <tr><td>[field1]</td><td>[field2]</td><td>[field3]</td><td>[field4]</td><td>[field5]</td></tr>
         </tbody>
         </table>
     [/feature]
@@ -368,16 +368,16 @@ La syntaxe est donc la suivante:
     <table id = 'TBL_initial' class="table table-striped" >
           <thead>
               <tr>
-                <th width='20%'>cod_stat_sous_route:</th>
-                <th width='10%'>num_rtss: </th>
-                <th width='10%'>num_route: </th>
-                <th width='20%'>num_tronc: </th>
-                <th width='20%'>num_sectn: </th>
+                <th width='20%'>field1:</th>
+                <th width='10%'>field2: </th>
+                <th width='10%'>field3: </th>
+                <th width='20%'>field4: </th>
+                <th width='20%'>field5: </th>
               </tr>
           </thead>
           <tbody>
     		[feature]
-    		    <tr><td>[cod_stat_sous_route]</td><td>[num_rtss]</td><td>[num_route]</td><td>[num_tronc]</td><td>[num_sectn]</td></tr>
+    		    <tr><td>[field1]</td><td>[field2]</td><td>[field3]</td><td>[field4]</td><td>[field5]</td></tr>
     		[/feature]
         </tbody>
         </table>
@@ -392,17 +392,17 @@ La syntaxe est donc la suivante:
     <table id = 'TBL_initial' class="table table-striped" >
           <thead>
               <tr>
-                <th width='20%'>cod_stat_sous_route:</th>
-                <th width='10%'>num_rtss: </th>
-                <th width='10%'>num_route: </th>
-                <th width='20%'>num_tronc: </th>
-                <th width='20%'>num_sectn: </th>
+                <th width='20%'>field1:</th>
+                <th width='10%'>field2: </th>
+                <th width='10%'>field3: </th>
+                <th width='20%'>field4: </th>
+                <th width='20%'>field5: </th>
     
     
               </tr>
           </thead>
           <tbody>
-             <tr><td>[cod_stat_sous_route]</td><td>[num_rtss]</td><td>[num_route]</td><td>[num_tronc]</td><td>[num_sectn]</td></tr>
+             <tr><td>[field1]</td><td>[field2]</td><td>[field3]</td><td>[field4]</td><td>[field5]</td></tr>
         </tbody>
     </table>
 
@@ -424,11 +424,11 @@ La syntaxe est donc la suivante:
     
     { "type": "Feature",
      "properties": { 
-     "cod_stat_sous_route": "[cod_stat_sous_route]", 
-     "num_rtss": "[num_rtss]", 
-     "num_route": "[num_route]", 
-     "num_tronc": "[num_tronc]", 
-     "num_sectn": "[num_sectn]" ,
+     "cod_stat_sous_route": "[field1]", 
+     "num_rtss": "[field2]", 
+     "num_route": "[field3]", 
+     "num_tronc": "[field4]", 
+     "num_sectn": "[field5]" ,
      "url_ref":  "http://www.perdu.com/"},
       "geometry": { 
      "type": "LineString", 
@@ -455,11 +455,11 @@ La syntaxe est donc la suivante:
     
     { "type": "Feature",
      "properties": { 
-     "cod_stat_sous_route": "[cod_stat_sous_route]", 
-     "num_rtss": "[num_rtss]", 
-     "num_route": "[num_route]", 
-     "num_tronc": "[num_tronc]", 
-     "num_sectn": "[num_sectn]" ,
+     "cod_stat_sous_route": "[field1]", 
+     "num_rtss": "[field2]", 
+     "num_route": "[field3]", 
+     "num_tronc": "[field4]", 
+     "num_sectn": "[field5]" ,
      "url_ref":  "http://www.perdu.com/"},
      "geometry": { 
      "type": "Point", 
