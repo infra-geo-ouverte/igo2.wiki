@@ -18,10 +18,10 @@ Raccourcis:
 
 
 # Objectif:
-Le but de cette page, dans le contexte d'IGO-2 est de permettre au diffuseur de données WMS utilisant Mapserver de pouvoir ajouter un type de gabarit à son "offre de service" tout en étant en mesure de conserver les gabarits existants (html). 
+Permettre au diffuseur de données WMS utilisant Mapserver de pouvoir ajouter un type de gabarit à son "offre de service" tout en étant en mesure de conserver les gabarits existants (html). 
 
 
-Exemple AVEC approche multi-gabarits:
+Exemple sans approche multi-gabarits:
 Service_source_origine.map
 * couche1.map  ==> template_couche1.html
 * ...
@@ -59,13 +59,13 @@ Service_source_modifie.map
         NAME 'json'
         DRIVER 'TEMPLATE'
         MIMETYPE 'application/json'  # nom d'appel du format dans l'url wms : ...&INFO_FORMAT=application/json&...
-        FORMATOPTION "FILE=../gabarits/json.json"
+        FORMATOPTION "FILE=../gabarits/json.tmpl"
     END
     OUTPUTFORMAT
         NAME 'custom'
         DRIVER 'TEMPLATE'
         MIMETYPE 'custom'  # nom d'appel du format dans l'url wms : ...&INFO_FORMAT=custom&...
-        FORMATOPTION "FILE=../gabarits/custom.custom"
+        FORMATOPTION "FILE=../gabarits/custom.tmpl" # Extension permises: http://mapserver.gis.umn.edu/mapfile/template.html#notes
     END
 ## 2. Ajouter à la WEB/metadata 'map' du mapfile:
 Cette section permet à Mapserver de tolérer/laisser passer ces formats.
@@ -118,7 +118,7 @@ La syntaxe est donc la suivante:
           NAME 'json'
           DRIVER 'TEMPLATE'
           MIMETYPE 'application/json'
-          FORMATOPTION "FILE=gabarits/json.tmpl"
+          FORMATOPTION "FILE=gabarits/json.tmpl" # Extension permises: http://mapserver.gis.umn.edu/mapfile/template.html#notes
         END
                 
         OUTPUTFORMAT
@@ -312,6 +312,7 @@ La syntaxe est donc la suivante:
 
 
 ### TEMPLATE HTML
+Nom du fichier présenté: html.html
 
     // MapServer Template
       <html>
@@ -397,7 +398,8 @@ La syntaxe est donc la suivante:
      </body>
     <html>
 
-### TEMPLATE HTML (include)
+### TEMPLATE HTML (include) 
+Nom du fichier présenté: exemple_include_dans_parent.html
 
     \\MAPSERVER TEMPLATE
     <table id = 'TBL_initial' class="table table-striped" >
@@ -419,6 +421,7 @@ La syntaxe est donc la suivante:
 
 
 ### TEMPLATE JSON
+Nom du fichier présenté: json.tmpl
 
     \\ MapServer Template
     
