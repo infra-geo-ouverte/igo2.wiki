@@ -435,11 +435,11 @@ La syntaxe est donc la suivante:
     
     { "type": "Feature",
      "properties": { 
-     "cod_stat_sous_route": "[field1]", 
-     "num_rtss": "[field2]", 
-     "num_route": "[field3]", 
-     "num_tronc": "[field4]", 
-     "num_sectn": "[field5]" ,
+     "field1": "[field1]", 
+     "field2": "[field2]", 
+     "field3": "[field3]", 
+     "field4": "[field4]", 
+     "field5": "[field5]" ,
      "url_ref":  "http://www.perdu.com/"},
       "geometry": { 
      "type": "LineString", 
@@ -466,11 +466,11 @@ La syntaxe est donc la suivante:
     
     { "type": "Feature",
      "properties": { 
-     "cod_stat_sous_route": "[field1]", 
-     "num_rtss": "[field2]", 
-     "num_route": "[field3]", 
-     "num_tronc": "[field4]", 
-     "num_sectn": "[field5]" ,
+     "field1": "[field1]", 
+     "field2": "[field2]", 
+     "field3": "[field3]", 
+     "field4": "[field4]", 
+     "field5": "[field5]" ,
      "url_ref":  "http://www.perdu.com/"},
      "geometry": { 
      "type": "Point", 
