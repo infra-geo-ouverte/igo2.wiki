@@ -1,3 +1,21 @@
+Raccourcis:
+* [Objectifs](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#objectif)
+* [Méthode](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#m%C3%A9thode)
+   * [1. Ajouter à la section 'map' du mapfile](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#1-ajouter-%C3%A0-la-section-map-du-mapfile)
+   * [2-Ajouter à la WEB/metadata 'map' du mapfile](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#2-ajouter-%C3%A0-la-webmetadata-map-du-mapfile)
+   * [3. Ajouter pour chaque couche](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#3-ajouter-pour-chaque-couche)
+   * [4. Création/édition du fichier gabarit parent](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#3-cr%C3%A9ation%C3%A9dition-du-fichier-gabarit-parent-gabaritshtmlhtml-ou-jsonjson-ou-)
+
+* [Exemple complet](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#2-exemple-complet)
+   * [1. MAPFILE](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#mapfile)
+   * [2. TEMPLATE HTML](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#template-html)
+   * [3. TEMPLATE HTML (include)](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#template-html-include)
+   * [4. TEMPLATE JSON](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#template-json)
+* [Exemples d'appels](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#exemples-dappels)
+* [Références](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#références)
+
+
+
 
 # Objectif:
 Le but de cette page, dans le contexte d'IGO-2 est de permettre au diffuseur de données WMS utilisant Mapserver de pouvoir ajouter un type de gabarit à son "offre de service" tout en étant en mesure de conserver les gabarits existants (html). 
@@ -59,7 +77,7 @@ Activer la pour qu’ils soient interrogeable. La valeur n'est pas obligatoireme
 
     TEMPLATE "void"  # Mapserver redirigera vers le bon gabarit selon le INFO_FORMAT spécifié dans l’url
 
-## 3. Création/édition du fichier gabarit parent ../gabarits/html.html ou json.json ou …
+## 4. Création/édition du fichier gabarit parent ../gabarits/html.html ou json.json ou …
 Syntaxe légèrement différente. Voir : 
 [http://mapserver.gis.umn.edu/output/template_output.html](http://mapserver.gis.umn.edu/output/template_output.html)
 
@@ -482,5 +500,6 @@ https://ws.mapserver.transports.gouv.qc.ca/swtq?SERVICE=WMS&VERSION=1.3.0&REQUES
 ## Références:
 * http://mapserver.gis.umn.edu/output/template_output.html
 * http://mapserver.gis.umn.edu/mapfile/template.html
+* http://osgeo-org.1560.x6.nabble.com/Multi-template-td5317599.html
 * Service d'essai: https://ws.mapserver.transports.gouv.qc.ca/swtq?service=wms&request=getcapabilities
 * Layer d'essai: histo_stations_meteoroutieres
