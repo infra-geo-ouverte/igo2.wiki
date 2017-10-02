@@ -1,3 +1,11 @@
+## Références:
+* http://mapserver.gis.umn.edu/output/template_output.html
+* http://mapserver.gis.umn.edu/mapfile/template.html
+* Service d'essai: https://ws.mapserver.transports.gouv.qc.ca/swtq?service=wms&request=getcapabilities
+* Layer d'essai: histo_stations_meteoroutieres
+
+
+
 # Objectif:
 Le but de cette page, dans le contexte d'IGO-2 est de permettre au diffuseur de données WMS utilisant Mapserver de pouvoir ajouter un type de gabarit à son "offre de service" tout en étant en mesure de conserver les gabarits existants (html). 
 
@@ -50,6 +58,7 @@ Service_source_modifie.map
     END
 ## 2. Ajouter à la WEB/metadata 'map' du mapfile:
 Cette section permet à Mapserver de tolérer/laisser passer ces formats.
+    
     "wms_getfeatureinfo_formatlist" "application/json,text/html" # ou n'importe quel nom créé
 
 ## 3. Ajouter pour chaque couche:
