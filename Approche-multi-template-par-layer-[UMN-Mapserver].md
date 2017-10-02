@@ -1,10 +1,3 @@
-## Références:
-* http://mapserver.gis.umn.edu/output/template_output.html
-* http://mapserver.gis.umn.edu/mapfile/template.html
-* Service d'essai: https://ws.mapserver.transports.gouv.qc.ca/swtq?service=wms&request=getcapabilities
-* Layer d'essai: histo_stations_meteoroutieres
-
-
 
 # Objectif:
 Le but de cette page, dans le contexte d'IGO-2 est de permettre au diffuseur de données WMS utilisant Mapserver de pouvoir ajouter un type de gabarit à son "offre de service" tout en étant en mesure de conserver les gabarits existants (html). 
@@ -484,3 +477,10 @@ La syntaxe est donc la suivante:
 https://ws.mapserver.transports.gouv.qc.ca/swtq?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&BBOX=-7993532.31452932488173246,5748564.07200030609965324,-7764019.79204700607806444,6069813.39767392352223396&CRS=EPSG:3857&WIDTH=673&HEIGHT=942&LAYERS=histo_stations_meteoroutieres&STYLES=&FORMAT=image/png&QUERY_LAYERS=histo_stations_meteoroutieres&INFO_FORMAT=text/html&I=331&J=435&FEATURE_COUNT=10
 
 https://ws.mapserver.transports.gouv.qc.ca/swtq?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&BBOX=-7993532.31452932488173246,5748564.07200030609965324,-7764019.79204700607806444,6069813.39767392352223396&CRS=EPSG:3857&WIDTH=673&HEIGHT=942&LAYERS=histo_stations_meteoroutieres&STYLES=&FORMAT=image/png&QUERY_LAYERS=histo_stations_meteoroutieres&INFO_FORMAT=application/json&I=331&J=435&FEATURE_COUNT=10
+
+
+## Références:
+* http://mapserver.gis.umn.edu/output/template_output.html
+* http://mapserver.gis.umn.edu/mapfile/template.html
+* Service d'essai: https://ws.mapserver.transports.gouv.qc.ca/swtq?service=wms&request=getcapabilities
+* Layer d'essai: histo_stations_meteoroutieres
