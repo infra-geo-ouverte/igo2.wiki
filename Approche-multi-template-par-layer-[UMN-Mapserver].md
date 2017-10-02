@@ -4,7 +4,7 @@ Raccourcis:
    * [1. Ajouter à la section 'map' du mapfile](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#1-ajouter-%C3%A0-la-section-map-du-mapfile)
    * [2-Ajouter à la WEB/metadata 'map' du mapfile](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#2-ajouter-%C3%A0-la-webmetadata-map-du-mapfile)
    * [3. Ajouter pour chaque couche](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#3-ajouter-pour-chaque-couche)
-   * [4. Création/édition du fichier gabarit parent](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#3-cr%C3%A9ation%C3%A9dition-du-fichier-gabarit-parent-gabaritshtmlhtml-ou-jsonjson-ou-)
+   * [4. Création/édition du fichier gabarit parent](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#4-cr%C3%A9ation%C3%A9dition-du-fichier-gabarit-parent-gabaritshtmlhtml-ou-jsonjson-ou-)
 
 * [Exemple complet](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#2-exemple-complet)
    * [1. MAPFILE](https://github.com/infra-geo-ouverte/igo2/wiki/Approche-multi-template-par-layer-[UMN-Mapserver]#mapfile)
