@@ -73,7 +73,7 @@ Cette section permet à Mapserver de tolérer/laisser passer ces formats.
     "wms_getfeatureinfo_formatlist" "application/json,text/html" # ou n'importe quel nom créé
 
 ## 3. Ajouter pour chaque couche:
-Activer la pour qu’ils soient interrogeable. La valeur n'est pas obligatoirement fixé à 'void'. Peut être n'importe quelle valeur. Pourvu que la balise TEMPLATE soit non vide.
+Activer la balise pour qu’elle soit interrogeable. La valeur n'est pas obligatoirement fixé à 'void'. Peut être n'importe quelle valeur. Pourvu que la balise TEMPLATE soit non vide.
 
     TEMPLATE "void"  # Mapserver redirigera vers le bon gabarit selon le INFO_FORMAT spécifié dans l’url
 
