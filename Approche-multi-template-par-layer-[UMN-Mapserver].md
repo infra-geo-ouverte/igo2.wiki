@@ -18,7 +18,7 @@ Raccourcis:
 
 
 # Objectif:
-Permettre au diffuseur de données WMS utilisant Mapserver de pouvoir ajouter un type de gabarit à son "offre de service" tout en étant en mesure de conserver les gabarits existants (html). 
+Permettre au diffuseur de données WMS utilisant Mapserver de pouvoir ajouter un type de gabarit à son "offre de service" tout en étant en mesure de conserver les gabarits existants (html pour desktop et ArcGIS). 
 
 
 Exemple sans approche multi-gabarits:
