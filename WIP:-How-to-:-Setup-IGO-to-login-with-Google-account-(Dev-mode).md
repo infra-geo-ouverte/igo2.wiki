@@ -25,7 +25,7 @@ Here my target setup for my developpements:
     * You will need to configure the Oauth Form (message to inform user that he will use google to get an autorization).
     * The type of application is a Web Application.
     * Google will provide you a client ID and Secret **Keep it for IGO2 and API config.** 
-    * Edit this application to setup the Authorized JavaScript origins as http://localhost:4200 & http://localhost:5000 & http://localhost:8000, respectivly for IGO2, API and KONG.
+    * Edit this application to setup the Authorized JavaScript origins as http://localhost:4200 & http://localhost:5000 & http://localhost:8000, respectivly for IGO2, API and KONG. Do not set local IP as 192.x.x.x because Google API do not autorize these IP ranges
 
 
 
