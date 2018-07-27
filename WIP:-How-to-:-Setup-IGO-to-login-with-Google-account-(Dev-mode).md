@@ -19,9 +19,10 @@ Here my target setup for my developpements:
 
 
 ## Setup for Kong:
+1. Start your Kong Instance (kong start). From a Windows machine, sometime, the Kong Backend (Postgresql) do not start. In this case `sudo service postgresql start -exec kong start`
 1. Add Api and user and plugins.
 2. OR
-3. Use this [pythn script](https://gist.github.com/pelord/1aef893c90b7d5941f21c063fa0c8b20) to configurate your Kong. Important, the script will output 2 ids. Anonymous ID & Admin ID. Keep them to configure your API. 
+3. Use this [python script](https://gist.github.com/pelord/1aef893c90b7d5941f21c063fa0c8b20) to configurate your Kong. Important, the script will output 2 ids. Anonymous ID & Admin ID. Keep them to configure your API. 
 4.Your can also retrieve user's id at : http://YOUR_KONG_IP:8001/consumers
 
 
@@ -48,3 +49,6 @@ Here my target setup for my developpements:
 }
 `
 2. Intialize you sqlite container by running `npm run initDB`
+3. You now have a sqlite containing default context (map) and some layers included.
+4. Start the API with `npm start `
+
