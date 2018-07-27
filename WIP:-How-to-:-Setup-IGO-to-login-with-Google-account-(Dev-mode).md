@@ -84,7 +84,7 @@ Here my target setup for my developpements:
       }
 }
 `
-2. Nothe the url that were set. /igo2 and /igo2/users . This is refering to the name of the API created into Kong. If your name differs, change it here!!!.
+2. Note the the url that were set. /igo2 and /igo2/users . This is refering to the name of the API created into Kong. If your name differs, change it here!!!.
 3. In a dev mode, setup or append to your proxy.conf.js : `    
     "/igo2": {
         "target": "http://YOUR_KONG_IP:8000",
