@@ -5,7 +5,7 @@ There is 4 components implied into this cookbook:
 4. Google Developper Console, hereafter refered as [Dev Console](https://console.developers.google.com/)
 
 Here my target setup for my developpements:
-* IGO2 runnuing on localhost:4200
+* IGO2 running on localhost:4200
 * API running on localhost:5000 with a sqlite as backend. 
 * Kong running on a VirtualBox (from vagrant) on localhost:8000 & localhost:8001
 * Dev Console with [People API ](https://developers.google.com/people/) activated  
