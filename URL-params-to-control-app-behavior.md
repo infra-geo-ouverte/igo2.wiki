@@ -74,7 +74,6 @@ Example:
 * llcr=1 or 0
     * show in TOC, only layers in scale range
 
-**Not in production on ..igo2/apercu-qc/ , but merged into github** [**Pull request 248**](https://github.com/infra-geo-ouverte/igo2-lib/pull/248)
 
 Example:
 * https://geoegl.msp.gouv.qc.ca/igo2/apercu-qc/?context=mtq&llck=rtss
