@@ -56,14 +56,20 @@ Example:
 * https://geoegl.msp.gouv.qc.ca/igo2/apercu-qc/?tool=print
 * https://geoegl.msp.gouv.qc.ca/igo2/apercu-qc/?tool=shareMap
 ***
-### 6. Routing/directions: 
+### 6. Search: 
+* search=text
+
+Example:
+* https://geoegl.msp.gouv.qc.ca/igo2/apercu-qc/?search=-73.8870528502633,45.8205452251788&zoom=18
+***
+### 7. Routing/directions: 
 * tool=directions
 * routing=     (list of longitude,latitude, semicolon separated values)
 
 Example:
 * https://geoegl.msp.gouv.qc.ca/igo2/apercu-qc/?tool=directions&routing=-72.4540601953125,47.86101094949734;-70.65092909179685,47.24932843990587
 ***
-### 7. Control layer list (table of content or TOC): 
+### 8. Control layer list (table of content or TOC): 
 
 * llck=keywordToReduceLayersList
     * use metadata keyword list retrieved from metadata/keywordList array or by getCapabilities (WMS/WMTS)
