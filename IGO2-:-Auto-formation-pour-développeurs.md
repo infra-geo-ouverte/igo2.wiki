@@ -34,7 +34,7 @@ Si vous souhaitez intégrer la communauté IGO, la création d'un compte sur le 
 
 Pour entrer en contact avec la communauté et notamment avec l’ambassadeur et les développeurs, il est possible : 
 * d’intégrer la messagerie instantanée de [Gitter](https://gitter.im) (https://gitter.im/igo2/). Vous pourrez alors vous authentifier à partir de votre compte [GitHub](https://github.com/). 
-* de contacter directement les équipes des impliqués dans le projet IGO à partir de cette adresse courriel (info@igouverte.org).
+* de contacter directement les équipes des impliqués dans le projet IGO à partir de cette adresse courriel (info(a)igouverte.org).
 
 
 # Jour 1 : Comprendre [Git](https://git-scm.com/)
