@@ -42,7 +42,7 @@ Pour entrer en contact avec la communauté et notamment avec l’ambassadeur et 
 
 
 Le développeur doit faire des exercices simples avec des référentiels et copies de travail sur son poste de travail.
-* https://www.tutorialspoint.com/git/index.htm/ 
+* https://www.tutorialspoint.com/git/index.htm
 * En français : https://git.goffinet.org/
 * Liens utiles pour les commandes : https://about.gitlab.com/images/press/git-cheat-sheet.pdf 
 * Le lien vers le dépôt [GitHub](https://github.com/) de IGO: https://github.com/infra-geo-ouverte 
