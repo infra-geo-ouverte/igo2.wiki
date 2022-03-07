@@ -71,7 +71,7 @@ NPM permet de télécharger des packages provenant d'un site de référence : h
 * https://angular.io/cli/ 
 * Angular Tutorial for Beginners: Learn Angular & TypeScript : [lien Youtube](https://www.youtube.com/watch?v=k5E2AVpwsko&list=PLyx5sexv1L3KRAQyOwoLG_qMYluRHPGC8&index=2&t=4522s&ab_channel=ProgrammingwithMosh )
 
-Pour ceux qui voudrait en apprendre plus sur [Angular](https://angular.io/), il existe une formation payante : https://www.angularacademy.ca/ 
+Pour ceux qui voudraient en apprendre plus sur [Angular](https://angular.io/), il existe une formation payante : https://www.angularacademy.ca/ 
 
 
 # Jour 5 : Découvrir, utiliser et analyser [IGO2](https://github.com/infra-geo-ouverte/igo2) et [IGO2-LIB](https://github.com/infra-geo-ouverte/igo2-lib)
@@ -87,7 +87,7 @@ L’installation locale des deux modules est décrite ici :
 
 Si vous souhaitez appliquer des modifications de la librairie à l’assemblage, il suffit de remplacer les fichiers « /node_modules/@igo2 » de l’assemblage (igo2) par les fichiers transpilés de la librairie (igo2-lib), sous le répertoire « dist ».
 
-Si vous souhaitez visualiser l’instance publique d’IGO2, elle est disponible à ce lien : https://geoegl.msp.gouv.qc.ca/igo2/apercu-qc/. Certains menus offrent des aides interactives et une documentation abrégée est fourni dans le menu principal en cliquant sur l’icône du point d’interrogation.
+Si vous souhaitez visualiser l’instance publique d’IGO2, elle est disponible à ce lien : https://geoegl.msp.gouv.qc.ca/igo2/apercu-qc/. Certains menus offrent des aides interactives et une documentation abrégée est fournie dans le menu principal en cliquant sur l’icône du point d’interrogation.
 
 Si vous désirez seulement exécuter l'application, des paquets transpilés sont déjà disponible pour différentes versions de l'application IGO2.
 * [Lien de téléchargement](https://github.com/infra-geo-ouverte/igo2#t%C3%A9l%C3%A9chargement)
