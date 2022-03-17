@@ -85,11 +85,11 @@ L’installation locale des deux modules est décrite ici :
 * https://github.com/infra-geo-ouverte/igo2-lib#for-developers 
 * https://github.com/infra-geo-ouverte/igo2#installation-et-d%C3%A9marrage
 
-Si vous souhaitez appliquer des modifications de la librairie à l’assemblage, il suffit de remplacer les fichiers « /node_modules/@igo2 » de l’assemblage (igo2) par les fichiers transpilés de la librairie (igo2-lib), sous le répertoire « dist ».
+Si vous souhaitez appliquer des modifications de la librairie à l’assemblage, il suffit de remplacer les fichiers « /node_modules/@igo2 » de l’assemblage (igo2) par les fichiers [transpilés](https://www.oreilly.com/library/view/angular-6-by/9781788835176/ae0bb7f9-4f5b-4944-8a4c-fb8f9dd3e03d.xhtml)de la librairie (igo2-lib), sous le répertoire « dist ».
 
 Si vous souhaitez visualiser l’instance publique d’IGO2, elle est disponible à ce lien : https://geoegl.msp.gouv.qc.ca/igo2/apercu-qc/. Certains menus offrent des aides interactives et une documentation abrégée est fournie dans le menu principal en cliquant sur l’icône du point d’interrogation.
 
-Si vous désirez seulement exécuter l'application, des paquets transpilés sont déjà disponible pour différentes versions de l'application IGO2.
+Si vous désirez seulement exécuter l'application, des paquets [transpilés](https://www.oreilly.com/library/view/angular-6-by/9781788835176/ae0bb7f9-4f5b-4944-8a4c-fb8f9dd3e03d.xhtml) sont déjà disponible pour différentes versions de l'application IGO2.
 * [Lien de téléchargement](https://github.com/infra-geo-ouverte/igo2#t%C3%A9l%C3%A9chargement)
 Il s'agit par la suite de servir le fichier index.html avec votre serveur Web préféré.
 
