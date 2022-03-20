@@ -2,7 +2,7 @@ Bienvenue dans le Wiki IGO2!
 
 ### Vidéo de promotion:
 
- LIEN VIDEO TODO
+https://user-images.githubusercontent.com/58278851/152652130-682b233b-d3d6-4607-8d55-2096dc9dc9df.mp4
 
 ### Voici les pages disponible:
 * [IGO2 : Auto formation pour développeurs](https://github.com/infra-geo-ouverte/igo2/wiki/IGO2-:-Auto-formation-pour-d%C3%A9veloppeurs)
