@@ -6,6 +6,6 @@ Bienvenue dans le Wiki IGO2!
 ### Installation IGO2
 * https://github.com/infra-geo-ouverte/igo2#installation-et-d%C3%A9marrage
 
-### Le minimum pour contribuer:
-* [IGO2 : Auto formation pour développeurs](https://github.com/infra-geo-ouverte/igo2/wiki/IGO2-:-Auto-formation-pour-d%C3%A9veloppeurs)
+### Le minimum pour contribuer: 
+* [Guide d'auto formation à IGO2 pour développeurs](https://github.com/infra-geo-ouverte/igo2/wiki/IGO2-:-Auto-formation-pour-d%C3%A9veloppeurs)
 
