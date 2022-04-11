@@ -55,7 +55,7 @@ Le développeur doit faire des exercices simples avec des référentiels et copi
 * En français : https://blog.cellenza.com/developpement-specifique/web-developpement-specifique/introduction-a-typescript/
 
 
-# Jour 3 : Comprendre [NodeJS](https://nodejs.org/en/)
+# Jour 2 : Comprendre [NPM](https://nodejs.org/en/)
 
 La méthode « package » NPM : Node Package Manager est le processus qu'il faut comprendre. Les commandes [NodeJS](https://docs.npmjs.com/cli/v8/commands) sont à la base des déploiements IGO2.
 * https://www.w3schools.com/nodejs/default.asp
@@ -65,7 +65,7 @@ La méthode « package » NPM : Node Package Manager est le processus qu'il fa
 NPM permet de télécharger des packages provenant d'un site de référence : https://www.npmjs.com/ 
 
 
-# Jour 4 : Comprendre [Angular](https://angular.io/)
+# Jour 3 et 4 : Comprendre [Angular](https://angular.io/)
 [Angular](https://angular.io/) est une librairie utilisant le langage [Typescript](https://www.typescriptlang.org/), HTML et CSS. Il permet la création d’applications Web dynamique. Le développeur doit essayer de comprendre la ligne de commande de [Angular](https://angular.io/cli/).
 * https://angular.io/tutorial/  (Tour of Heroes)
 * https://angular.io/cli/ 
