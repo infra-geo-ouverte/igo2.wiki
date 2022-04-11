@@ -48,14 +48,14 @@ Le développeur doit faire des exercices simples avec des référentiels et copi
 * Le lien vers le dépôt [GitHub](https://github.com/) de IGO: https://github.com/infra-geo-ouverte 
 
 
-# Jour 2 : Comprendre [Typescript](https://www.typescriptlang.org/)
+# Jour 2 (1/2) : Comprendre [Typescript](https://www.typescriptlang.org/)
 
 [Typescript](https://www.typescriptlang.org/) est un langage basé sur [Javascript](https://www.javascript.com). Celui-ci comprend une sécurité supplémentaire au niveau du typage. Le développeur doit faire les exercices sur le site de référence.
 * https://www.typescriptlang.org/docs/ 
 * En français : https://blog.cellenza.com/developpement-specifique/web-developpement-specifique/introduction-a-typescript/
 
 
-# Jour 2 : Comprendre [NPM](https://nodejs.org/en/)
+# Jour 2 (2/2) : Comprendre [NPM](https://nodejs.org/en/)
 
 La méthode « package » NPM : Node Package Manager est le processus qu'il faut comprendre. Les commandes [NodeJS](https://docs.npmjs.com/cli/v8/commands) sont à la base des déploiements IGO2.
 * https://www.w3schools.com/nodejs/default.asp
