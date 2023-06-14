@@ -9,3 +9,5 @@ Bienvenue dans le Wiki IGO2!
 ### Le minimum pour contribuer
 * [Guide d'auto formation à IGO2 pour développeurs](https://github.com/infra-geo-ouverte/igo2/wiki/IGO2-:-Auto-formation-pour-d%C3%A9veloppeurs)
 
+### Recettes
+* [Ajouter une couche de service à partir d'un index](https://github.com/infra-geo-ouverte/igo2/wiki/Ajouter-une-couche-de-service-%C3%A0-partir-d'un-index)
